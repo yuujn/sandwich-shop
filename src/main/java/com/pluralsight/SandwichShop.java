@@ -20,6 +20,26 @@ public class SandwichShop {
             return;
         }
 
+        System.out.print("Do you want a loaded sandwich? (yes/no): ");
+        String loadedChoice = scan.next();
+        boolean isLoaded;
+        if (loadedChoice.equals("yes")) {
+            isLoaded = true;
+        } else if (loadedChoice.equals("no")) {
+            isLoaded = false;
+        } else {
+            System.out.println("Didn't say yes or no.");
+            return;
+        }
+
+        if (isLoaded) {
+            if (choice == 1) {
+                sandwichPrice += 1.;
+            } else {
+                sandwichPrice += 1.75;
+            }
+        }
+
         System.out.print("Please enter your age: ");
         int age = scan.nextInt();
 
